@@ -19,7 +19,7 @@ $$M\omega_{l+1} = \omega_l$$
 where $M$ is the matrix with coefficients of the discretized heat equation at each point in space. Each element in the matrix M is defined by:
 $$M_{ij} = I_{ij} - \alpha \frac{\Delta t}{\Delta x^2} \sum_{k=0}^{n-1} D_{kij}.$$
 
-Here, $I$ is the identity matrix,$\Delta t$ is the time step size,$\Delta x$ is the spatial step size, $\alpha$ the heat coefficient and $D_{kij}$ is the approximated second order derivative for spatial dimension $k$. 
+Here, $I$ is the identity matrix, $\Delta t$ is the time step size, $\Delta x$ is the spatial step size, $\alpha$ the heat coefficient and $D_{kij}$ is the approximated second order derivative for spatial dimension $k$. 
 
 This is implemented in C++ using class templates and consists of the following components:
 - A vector class that stores the temperature values and supports addition, subtraction, scalar multiplication and the dot product.
